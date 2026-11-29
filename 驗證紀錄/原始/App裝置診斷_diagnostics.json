@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "phase0-device-diagnostics-v1",
+  "buildId": "timing-event-traceability-v1",
+  "exportedAt": "2026-11-25T08:48:47.729Z",
+  "startedAt": "2026-11-25T08:45:57.463Z",
+  "diagnosticDurationSec": 170.27,
+  "environment": {
+    "browser": {
+      "name": "Safari",
+      "major": "27"
+    },
+    "os": {
+      "name": "iOS",
+      "major": "18"
+    },
+    "viewport": {
+      "width": 852,
+      "height": 393
+    },
+    "orientation": "landscape-primary",
+    "devicePixelRatio": 3,
+    "audioSampleRate": 48000
+  },
+  "camera": {
+    "requested": {
+      "width": 640,
+      "height": 480,
+      "facingMode": "environment"
+    },
+    "actual": {
+      "width": 640,
+      "height": 480,
+      "frameRate": 30,
+      "facingMode": "environment",
+      "aspectRatio": 1.3333333333333333
+    }
+  },
+  "performance": {
+    "frameCallbackMode": "requestVideoFrameCallback",
+    "presentedFrameCount": 4953,
+    "poseResultCount": 4933,
+    "frameIntervalMs": {
+      "count": 4952,
+      "mean": 34.08,
+      "median": 34,
+      "p90": 42,
+      "p95": 42,
+      "min": 13,
+      "max": 222,
+      "stdDev": 6.13
+    },
+    "calculatedMeanFps": 29.34,
+    "inferenceDurationMs": {
+      "count": 4933,
+      "mean": 23.11,
+      "median": 23,
+      "p90": 31,
+      "p95": 31,
+      "min": 10,
+      "max": 883,
+      "stdDev": 14.21
+    },
+    "longFrameThresholdMs": 66.67,
+    "longFrameCount": 3,
+    "longFrameRatePercent": 0.06,
+    "analysisErrorCount": 0,
+    "lastAnalysisError": null
+  },
+  "privacy": {
+    "localExportOnly": true,
+    "excludedFields": [
+      "deviceId",
+      "groupId",
+      "label",
+      "ip",
+      "fullUserAgent",
+      "persistentIdentifier"
+    ]
+  }
+}
